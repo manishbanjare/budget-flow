@@ -1,0 +1,80 @@
+# Sources: सारे links
+
+## Channel research
+- [OutlierKit: Gaurav Katare Extra](https://outlierkit.com/channel/gauravkatareextra)
+- [Qoruz: Gaurav Katare](https://qoruz.com/GauravKatare01/youtube)
+- [Qoruz: Gaurav Katare Extra](https://qoruz.com/Gaurav_katare_Extra/youtube)
+- [HypeAuditor: FING](https://hypeauditor.com/youtube/UCm8EZfto3AdXqklkb2k550w/)
+- [Social Blade: FING](https://socialblade.com/youtube/channel/UCm8EZfto3AdXqklkb2k550w)
+
+## Round 2 fact-checks
+### Ghostwatch
+- [Wikipedia](https://en.wikipedia.org/wiki/Ghostwatch)
+- [Mental Floss](https://www.mentalfloss.com/article/87007/bbc-halloween-hoax-traumatized-viewers)
+- [Slashfilm](https://www.slashfilm.com/1069733/ghostwatch-at-30-the-brilliant-bbc-halloween-stunt-that-had-fatal-consequences)
+- [New Statesman](https://www.newstatesman.com/long-reads/2017/10/ghostwatch-halloween-hoax-changed-language-television)
+
+### Alternative 3
+- [Wikipedia](https://en.wikipedia.org/wiki/Alternative_3)
+- [Museum of Hoaxes](https://hoaxes.org/alt3.html)
+
+### Opération Lune / Dark Side of the Moon
+- [Wikipedia](https://en.wikipedia.org/wiki/Dark_Side_of_the_Moon_(2002_film))
+- [Open Culture](https://www.openculture.com/2012/06/idark_side_of_the_mooni_a_mockumentary_on_stanley_kubrick_and_the_moon_landing_hoax.html)
+
+### War of the Worlds का panic myth
+- [Slate](https://www.slate.com/articles/arts/history/2013/10/orson_welles_war_of_the_worlds_panic_myth_the_infamous_radio_broadcast_did.single.html)
+- [NPR](https://www.npr.org/2013/10/30/241797346/75-years-ago-war-of-the-worlds-started-a-panic-or-did-it)
+- [Poynter](https://www.poynter.org/reporting-editing/2013/threatened-by-radio-newspapers-exaggerated-war-of-the-worlds-panic/)
+- [PBS](https://www.pbs.org/newshour/nation/the-legend-of-the-war-of-the-worlds)
+
+### नंदा देवी plutonium mission
+- [Wikipedia](https://en.wikipedia.org/wiki/India%E2%80%93United_States_espionage_on_Nanda_Devi)
+- [Dawn](https://www.dawn.com/news/1961177)
+- [The Wire](https://m.thewire.in/article/security/inside-the-nanda-devi-nuclear-spy-mission-what-the-nyt-revisited-and-what-it-missed)
+- [Caravan](https://caravanmagazine.in/reportage/river-deep-mountain-high)
+- [Aaj Tak (Hindi)](https://www.aajtak.in/science/story/cia-nanda-devi-mission-lost-nuclear-device-threat-to-ganga-dskc-2413117-2025-12-15)
+
+### पुरुलिया arms drop
+- [Wikipedia](https://en.wikipedia.org/wiki/Purulia_arms_drop_case)
+- [The Week (2025)](https://www.theweek.in/theweek/specials/2025/12/27/purulia-arms-drop-case-30-years-later-indias-biggest-mystery-remains-unsolved.html)
+- [Open Magazine](https://openthemagazine.com/features/india/india-botched-up-operation-purulia)
+
+### Mass hysteria (Monkey Man, मुँहनोचवा, चोटी कटवा)
+- [Wikipedia: Monkey-man of Delhi](https://en.wikipedia.org/wiki/Monkey-man_of_Delhi)
+- [The Quint](https://www.thequint.com/news/india/braid-chopping-monkey-man-mass-hysteria)
+- [Scroll](https://scroll.in/article/846335/scroll_in)
+- [Time](https://content.time.com/time/specials/packages/article/0,28804,1916160_1916151_1916134,00.html)
+
+### Ring a Ring o' Roses
+- [Library of Congress](https://blogs.loc.gov/folklife/2014/07/ring-around-the-rosie-metafolklore-rhyme-and-reason/)
+- [Snopes](https://www.snopes.com/language/literary/rosie.asp)
+
+## Round 3 fact-checks
+### Amityville और Enfield (Conjuring)
+- [Snopes: Amityville](https://www.snopes.com/horrors/ghosts/amityville.asp)
+- [Live Science](https://www.livescience.com/6962-voice-reason-truth-amityville-horror.html)
+- [Biography.com](https://www.biography.com/crime/the-real-amityville-horror-facts)
+- [Time Out: Enfield](https://www.timeout.com/london/blog/five-reasons-why-londons-most-famous-poltergeist-case-is-a-hoax-061616)
+
+### बाबा वेंगा
+- [Wikipedia](https://en.wikipedia.com/wiki/Baba_Vanga)
+- [Fakti.bg](https://fakti.bg/en/world/1040141-everyone-is-putting-words-in-her-mouth-that-she-never-said-how-baba-vanga-s-prophecies-are-fueling-russian-propaganda)
+- [IBTimes (2026 predictions debunked)](https://www.ibtimes.co.uk/baba-vanga-2026-predictions-debunked-1818382)
+- [Cambridge (scholarly article)](https://www.cambridge.org/core/product/7EFE9311CFB5908A0C1FBF6CFCA60B9A/core-reader)
+- [Skeptic UK](https://www.skeptic.org.uk/?p=47858)
+
+### Simpsons predictions
+- [Snopes](https://www.snopes.com/simpsons-trump-prediction)
+- [Lead Stories](https://leadstories.com/hoax-alert/2020/11/fact-check-the-simpsons-did-not-predict-donald-trumps-2015-candidacy-announcement-or-the-2016-electoral-map.html)
+- [Snopes: Simpsons hoaxes की list](https://www.snopes.com/list/simpson-predictions-internet-hoaxes/)
+- [Skeptic UK](https://skeptic.org.uk/?p=45647)
+
+### भूल भुलैया / Manichitrathazhu
+- [Wikipedia](https://en.wikipedia.org/wiki/Manichitrathazhu)
+- [Onmanorama](https://www.onmanorama.com/travel/kerala/2019/08/01/alummoottil-meda-haunded-house-movie-manichitrathazhu.html)
+- [Alummoottil परिवार की site](https://alummoottil.com/memories/alummoottil-and-manichitrathazhu.html)
+- [Koimoi fact-check](https://www.koimoi.com/bollywood/is-bhool-bhulaiyaa-3s-manjulika-real-ghost-of-a-kerala-dancer-who-helped-kochu-kunju-channar-to-kill-the-dushto-raja-fact-check/)
+
+---
+**Note:** ⚠️ वाले topics (देखें `01-all-topics-list.md`) के sources अभी नहीं जुटाए गए हैं। Script से पहले उनकी अलग research करनी होगी।
