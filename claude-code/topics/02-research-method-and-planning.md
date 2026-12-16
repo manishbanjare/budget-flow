@@ -102,3 +102,14 @@ Tagline का सुझाव: *"सब जानते हैं कि क्
 3. 3+1 structure, हर part का cliffhanger और Hindi script outline।
 4. Thumbnail और title के ideas।
 5. User से मँगाने लायक: दोनों channels के top 20 वीडियो के titles और views (paste करके), और The Shraman का link (search में नहीं मिला)।
+
+---
+
+## 8. पहचान और "addiction" की strategy (Round 5)
+1. **Signature नाम:** हर वीडियो एक "श्रमण File #NN" हो, case file जैसा numbered। दर्शक files collect करने की आदत में आएगा।
+2. **Signature line:** शुरुआत में *"सब जानते हैं कि क्या हुआ। श्रमण पूछता है कि असल में क्या हुआ।"*, और अंत में *"श्रमण का सवाल"*, जिसमें दर्शक से एक सवाल पूछो। इससे comments आएँगे।
+3. **आवाज़ का persona:** जासूस या investigator जैसा शांत, गहरा narration। चिल्लाना नहीं, रहस्य बनाना।
+4. **Universe बनाओ:** हर वीडियो में पिछले या अगले वीडियो का छोटा-सा ज़िक्र हो (जैसे Sobhraj वाले वीडियो में Natwarlal), ताकि दर्शक पूरा channel देखे।
+5. **हर वीडियो के अंत में अगले का teaser:** *"अगली File में: वो आदमी जिसने Taj Mahal तीन बार बेचा…"*
+6. **Mix:** हर 4 वीडियो में 1 भारत का राज़, 1 मशहूर फ़िल्म या pop culture की असली कहानी, 1 relatable psychology topic, 1 global twist वाला topic।
+7. **Timing:** Netflix releases, news और त्योहारों से topic जोड़ो, जैसे दिसंबर-जनवरी में बाबा वेंगा।

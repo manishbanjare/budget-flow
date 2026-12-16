@@ -8,6 +8,42 @@
 
 ---
 
+## Round 5: पहचान बनाने वाले topics (16 दिसंबर 2026)
+**User की माँग:** "ऐसे topics जिनसे मेरी पहचान बने और लोग मेरे channel, मेरी आवाज़ और मेरे वीडियो के addict हो जाएँ।"
+
+### 1. "दुनिया के सबसे बड़े ठग" (Flagship series, 3+1)
+| Ep | Topic | Twist | Status |
+|---|---|---|---|
+| 1 | **नटवरलाल** (मिथिलेश कुमार श्रीवास्तव) | Taj Mahal 3 बार, लाल किला 2 बार, राष्ट्रपति भवन 1 बार "बेचने" की कहानियाँ (ये किंवदंतियाँ हैं, documented नहीं)। 1996 में 84 साल की उम्र में wheelchair पर होते हुए भी police की हिरासत से भाग गया। मौत भी दो बार: records में 2009, परिवार के अनुसार 1996। | ✅ |
+| 2 | **Charles Sobhraj ("Bikini Killer")** | 16 मार्च 1986 को Tihar से नशीली मिठाई खिलाकर भागा। Twist: वो **पकड़े जाने के लिए** भागा था, ताकि भारत की जेल में रहते-रहते Thailand का मौत की सज़ा वाला warrant expire हो जाए (दिसंबर 1995 में हुआ)। 6 अप्रैल 1986 को Goa में Madhukar Zende ने पकड़ा। Netflix के Black Warrant (2025) और Inspector Zende से जुड़ता है। | ✅ |
+| 3 | **Frank Abagnale (Catch Me If You Can)** | फ़िल्म "सच्ची कहानी" पर बनी थी। Twist: researcher Alan Logan के अनुसार उसका **सबसे बड़ा con उसकी अपनी कहानी** थी। Pilot, doctor, वकील और FBI वाले ज़्यादातर दावों का कोई सबूत नहीं मिलता। | ✅ |
+| 4 | **Finale: "सबसे बड़ा ठग कौन?"** | Victor Lustig (Eiffel Tower दो बार बेचा), Anna Delvey। Message: "ठगों की कहानियाँ भी ठगी हो सकती हैं।" | ⚠️ |
+
+### 2. "भारत के अनसुलझे राज़" (signature India series)
+| Topic | Details | Status |
+|---|---|---|
+| **नेताजी और गुमनामी बाबा** | Mukherjee और Sahai, दोनों commissions ने कहा कि गुमनामी बाबा नेताजी नहीं थे (Sahai report 2017)। पर उसी report में आवाज़ और handwriting की समानता भी दर्ज है, और critics ने जाँच पर सवाल उठाए। | ✅ |
+| **भारत के परमाणु वैज्ञानिकों की रहस्यमयी मौतें** | Lok Sabha में सरकार का जवाब: 2009–13 में DAE में 11 अप्राकृतिक मौतें। Sunday Guardian की RTI के अनुसार करीब 8 साल में लगभग 70 (इनमें 38 BARC से)। 2009 में BARC lab की आग में दो युवा researchers की मौत, Bombay HC में PIL। Homi Bhabha (1966) से जोड़कर पूरी series बन सकती है। | ✅ |
+| **लाल बहादुर शास्त्री, ताशकंद** | "The Tashkent Files" फ़िल्म से जुड़ता है। | ⚠️ |
+
+### 3. "आसमान से आया मेहमान?": 3I/ATLAS (FING जैसा aliens arc)
+- जुलाई 2025 में खोजी गई interstellar वस्तु। Harvard के Avi Loeb ने 18 "anomalies" गिनाकर इसे alien technology बताया। ✅
+- Twist: NASA के अनुसार यह comet है। Loeb ने खुद माना कि "सबसे संभावित नतीजा natural comet" है। Penn State के Jason Wright: "zero planetary scientists give Avi's claims any credence।" ✅
+- 'Oumuamua (2017) से जोड़कर 3+1 बन सकता है।
+
+### 4. "दिमाग़ का खेल" (relatable psychology series) ⚠️
+- **रात को छाती पर भूत बैठना = sleep paralysis:** हर दूसरे दर्शक ने महसूस किया होगा, इसलिए comments में अपने अनुभव लिखेंगे।
+- **Déjà vu, Mandela effect** (भारतीय उदाहरणों के साथ), **"कोई मुझे देख रहा है" वाली feeling**।
+
+### 5. "ज़िंदा बचने की कीमत" (survival stories) ⚠️
+- 1972 का Andes plane crash (Netflix की "Society of the Snow"), जिसमें ज़िंदा रहने के लिए साथियों की लाशें खानी पड़ीं।
+- Juliane Koepcke: 1971 में करीब 3 km की ऊँचाई से गिरकर बची, फिर 11 दिन जंगल में भटकी।
+
+### 6. "एक फ़ैसले की कीमत": IC 814 Kandahar hijack ⚠️ (संवेदनशील)
+- 1999 में यात्रियों के बदले छोड़े गए आतंकियों ने आगे क्या-क्या किया। राजनीतिक angle से बचकर सिर्फ़ तथ्य रखने होंगे।
+
+---
+
 ## Round 4: Conjuring जैसे और topics (16 दिसंबर 2026)
 **User की माँग:** "Conjuring वाली series बहुत अच्छी थी, उससे भी बेहतर ढूँढो।"
 **Pattern:** मशहूर फ़िल्म, श्राप या internet की चीज़ + उसकी "असली कहानी" + twist (या तो झूठ निकला, या सच फ़िल्म से भी ज़्यादा dark)।

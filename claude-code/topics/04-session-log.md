@@ -40,3 +40,8 @@
 **User ने माँगा:** "Conjuring वाली series बहुत अच्छी थी, उससे बेहतर और interesting topics ढूँढो।"
 **Claude ने किया:** 11 web searches (Stranger Things/Montauk, The Ring, Chucky/Robert, Hope Diamond, Exorcist, Slender Man, Tutankhamun, बहराइच, Ed Gein, Godzilla, Jaws)।
 **दिया:** Horror films की असली कहानी Season 2, "श्राप जो बेचे गए", "Internet ने भूत बनाया", Monster films के पीछे असली त्रासदी, भेड़िया बनाम बहराइच। Files भी update कीं।
+
+### Step 7: Round 5, पहचान वाले topics (16 दिसंबर 2026)
+**User ने माँगा:** ऐसे topics जिनसे पहचान बने और लोग channel के addict हो जाएँ।
+**Claude ने किया:** 6 web searches (Abagnale, नटवरलाल, परमाणु वैज्ञानिक, गुमनामी बाबा, 3I/ATLAS, Sobhraj)।
+**दिया:** "दुनिया के सबसे बड़े ठग" flagship series, भारत के अनसुलझे राज़, 3I/ATLAS, दिमाग़ का खेल, survival stories, IC 814, साथ में पहचान और addiction की strategy (file 02, section 8)।
