@@ -8,6 +8,50 @@
 
 ---
 
+## Round 4: Conjuring जैसे और topics (16 दिसंबर 2026)
+**User की माँग:** "Conjuring वाली series बहुत अच्छी थी, उससे भी बेहतर ढूँढो।"
+**Pattern:** मशहूर फ़िल्म, श्राप या internet की चीज़ + उसकी "असली कहानी" + twist (या तो झूठ निकला, या सच फ़िल्म से भी ज़्यादा dark)।
+
+### 1. "Horror films की असली कहानी": Season 2 (Conjuring के बाद)
+| Ep | फ़िल्म | असली कहानी / twist | Status |
+|---|---|---|---|
+| 1 | **The Exorcist** | 1949 का "Roland Doe" case। Researcher Mark Opsasnick के अनुसार लड़का एक बिगड़ैल, परेशान बच्चा था जो ध्यान पाने के लिए तमाशा करता था। वहाँ मौजूद पादरी Walter Halloran ने आवाज़ बदलते कभी नहीं सुनी। असली पहचान: Ronald Hunkeler (2020 में मौत)। | ✅ |
+| 2 | **The Ring (Sadako/Samara)** | Himeji Castle का Okiku वाला कुआँ, जो आज भी मौजूद है। Psychic Chizuko Mifune, जिसे public séance में fraud घोषित किया गया और 4 महीने बाद उसने आत्महत्या कर ली (Sadako की माँ का किरदार उसी पर)। Sadako Takahashi, जो "दिमाग़ से film पर तस्वीर छापने" का दावा करती थी। | ✅ |
+| 3 | **Chucky** | Key West का Robert the Doll, जो museum में रखा है। Twist: Chucky के creator Don Mancini ने कभी Robert को अपनी प्रेरणा नहीं बताया। असली प्रेरणा 80s के Cabbage Patch और My Buddy dolls थे। | ✅ |
+| 4 | **Psycho + Texas Chainsaw + Silence of the Lambs** | तीनों के पीछे एक ही आदमी, Ed Gein। Netflix की "Monster: The Ed Gein Story" (अक्टूबर 2025) No.1 पर रही। | ✅ |
+| 5 | **Stranger Things** | शुरुआत में इसका नाम "Montauk" था और यह Camp Hero (Long Island) पर आधारित था। Montauk Project की theory 1992 की Preston Nichols की किताब से आई, जिसका कोई सबूत नहीं। पर इसका आधार MKUltra सच था। 2018 में Charlie Kessler ने idea चुराने का मुक़दमा भी किया। | ✅ |
+
+### 2. "श्राप जो बेचे गए" (series)
+| Topic | Twist | Status |
+|---|---|---|
+| **Tutankhamun का श्राप** | Lord Carnarvon की मौत (1923, संक्रमित मच्छर के काटे से) के बाद अख़बारों ने श्राप की कहानी गढ़ी। लेखिका Marie Corelli की चिट्ठी, "मौत पंखों पर आएगी" वाली लाइन जो कब्र पर लिखी ही नहीं थी। The Lancet: मौत का कब्र से रिश्ता नहीं। | ✅ |
+| **Hope Diamond** | भारत (कोल्लूर खदान) से निकला हीरा। "हिंदू मूर्ति की आँख से चुराया गया" वाली श्राप की कहानी शायद Pierre Cartier ने हीरा Evalyn McLean को बेचने के लिए बढ़ा-चढ़ाकर सुनाई थी (1911)। | ✅ (Cartier की भूमिका "likely but unproven") |
+| **कोहिनूर का श्राप** | Round 0 से। | ⚠️ |
+| **Annabelle** | Conjuring series से crossover। | ⚠️ |
+
+### 3. "Internet ने भूत बनाया, भूत ने असली अपराध करवाया"
+| Topic | Twist | Status |
+|---|---|---|
+| **Slender Man** | जून 2009 में Something Awful forum के एक Photoshop contest में Eric Knudsen ("Victor Surge") ने इसे बनाया। 31 मई 2014 को Waukesha (अमेरिका) में दो 12 साल की लड़कियों ने इसे खुश करने के नाम पर अपनी सहेली को चाकू मारे। | ✅ |
+| **Momo, Blue Whale** | Round 1 और 2 से। | ⚠️ / ✅ |
+
+### 4. "Monster films के पीछे असली त्रासदी"
+| Topic | असली कहानी | Status |
+|---|---|---|
+| **Godzilla (1954)** | 1 मार्च 1954 को अमेरिका का Castle Bravo hydrogen bomb test हुआ, जिसकी radioactive राख में जापानी नाव Lucky Dragon No.5 फँस गई। Radio operator Aikichi Kuboyama की सितंबर 1954 में मौत हुई (वजह पर विवाद है)। Film में Godzilla जो पहली नाव डुबाता है, उस पर नंबर 5 लिखा है। | ✅ |
+| **Jaws** | जुलाई 1916 में New Jersey के तट पर 12 दिनों में 5 लोगों पर shark ने हमला किया, जिनमें 4 की मौत हुई। Benchley ने सीधा रिश्ता नकारा। Film के बाद sharks का बड़े पैमाने पर शिकार हुआ, Spielberg ने 2022 में इसका पछतावा जताया। | ✅ |
+
+### 5. भारत: "भेड़िया" फ़िल्म बनाम असली बहराइच
+- **बहराइच के भेड़िए (2024) ✅:** मार्च से हमले, जुलाई के बाद तेज़ी। 11 सितंबर तक 10 मौतें (9 बच्चे), 35 से ज़्यादा घायल। Operation Bhediya में 16 टीमें, drones और thermal camera लगे। 1997 में जौनपुर में भेड़ियों के हमले में 42 बच्चों की मौत हुई थी।
+- Stree, Munjya, Bhediya वाले horror-comedy universe की लोककथाओं से इसे जोड़ा जा सकता है ⚠️।
+
+### Round 4 के बाकी quick ideas ⚠️
+- Dracula बनाम असली Vlad the Impaler (Bram Stoker ने शायद सिर्फ़ नाम लिया था)
+- Ninja Hattori बनाम असली Hattori Hanzō (क्या वो सच में ninja था?)
+- Hachiko की असली कहानी
+
+---
+
 ## Round 3: Final और सबसे अच्छी list (user feedback के बाद) ⭐
 
 **Selection का नियम:** दर्शक उस चीज़ को पहले से जानता हो, उससे जुड़ा हो या उससे डरता हो। जैसे फ़िल्में जो उसने देखी हैं, बचपन के cartoons, या हर साल news में आने वाली बातें।
