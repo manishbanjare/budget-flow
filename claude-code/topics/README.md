@@ -13,6 +13,7 @@
 | `02-research-method-and-planning.md` | कौन से channels analyze किए, उनका formula, The Shraman का format (3+1), topic चुनने का scoring system, user feedback से मिली सीख |
 | `03-sources.md` | research में इस्तेमाल हुए सारे links, topic के हिसाब से |
 | `04-session-log.md` | पूरे session का क्रमवार हिसाब: user ने क्या माँगा, क्या दिया गया, user ने क्या कहा |
+| `06-channel-analysis.md` | @TheShraman के सारे 43 वीडियो के views, और data से निकला pattern (क्या चला, क्या नहीं) |
 | `05-next-session-prompt.md` | अगले session में copy-paste करने के लिए तैयार prompt |
 
 ## अगले session में कैसे इस्तेमाल करें

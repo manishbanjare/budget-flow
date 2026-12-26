@@ -45,3 +45,8 @@
 **User ने माँगा:** ऐसे topics जिनसे पहचान बने और लोग channel के addict हो जाएँ।
 **Claude ने किया:** 6 web searches (Abagnale, नटवरलाल, परमाणु वैज्ञानिक, गुमनामी बाबा, 3I/ATLAS, Sobhraj)।
 **दिया:** "दुनिया के सबसे बड़े ठग" flagship series, भारत के अनसुलझे राज़, 3I/ATLAS, दिमाग़ का खेल, survival stories, IC 814, साथ में पहचान और addiction की strategy (file 02, section 8)।
+
+### Step 8: Channel analysis (26 दिसंबर 2026)
+**User ने माँगा:** मेरे channel पर जो वीडियो चल रहे हैं, उन्हें analyze करके बताओ कि कैसे topics बनाऊँ।
+**Claude ने किया:** environment में www.youtube.com और socialblade.com allow करवाए (user ने approve किया), @TheShraman के 43 वीडियो का public data निकाला। देखें `06-channel-analysis.md`।
+**नतीजा:** Tumbbad (8.5K) और Osho (7.6K) जैसे "भारतीय कहानी + मशहूर फ़िल्म या नाम" वाले वीडियो चले। विदेशी cases, tech lectures और प्राचीन अटकलें नहीं चलीं।
